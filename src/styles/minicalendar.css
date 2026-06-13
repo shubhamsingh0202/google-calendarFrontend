@@ -1,0 +1,71 @@
+/* Mini Calendar container */
+.mini-calendar {
+  background: white;
+  padding: 10px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.mc-header {
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.mc-weekdays,
+.mc-week {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+}
+
+.mc-weekday {
+  text-align: center;
+  font-size: 12px;
+  padding: 4px 0;
+  color: #777;
+}
+
+.mc-day {
+  text-align: center;
+  padding: 6px 0;
+  cursor: pointer;
+  border-radius: 50%;
+  margin: 3px;
+  font-size: 14px;
+}
+
+.mc-day:hover {
+  background: #e6f0ff;
+}
+
+.mc-other {
+  color: #aaa;
+}
+
+.mc-selected {
+  background: #1a73e8 !important;
+  color: white;
+}
+
+/* ===========================
+   RESPONSIVE MINI CALENDAR
+=========================== */
+@media (max-width: 1024px) {
+  .mini-calendar {
+    padding: 6px;
+    margin-bottom: 12px;
+  }
+  .mc-header {
+    font-size: 14px;
+    margin-bottom: 6px;
+  }
+  .mc-day {
+    padding: 3px 0;
+    margin: 1px;
+    font-size: 12px;
+  }
+  .mc-weekday {
+    font-size: 10px;
+  }
+}
