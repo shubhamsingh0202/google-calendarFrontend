@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API = import.meta.env.VITE_API_URL;
+const API = import.meta.env.VITE_API_URL || 'https://google-calendar-clone-4.onrender.com';
 const API_URL = `${API}/api/events`;
 
 export const getEvents = async (start, end) => {
